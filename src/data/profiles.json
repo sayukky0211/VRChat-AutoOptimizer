@@ -1,0 +1,22 @@
+{
+  "_comment": "Target values per effective rank (0 = weakest, 4 = strongest). 'graphics' uses the GPU rank, 'avatars' uses the CPU/RAM rank. In VR both ranks are lowered by one because the frame budget is tighter (two eyes, 72-120 Hz). null = leave the user's current value alone. See docs/SETTINGS.md for what every value means.",
+  "graphics": {
+    "4": { "antialiasing": 8, "shadowQuality": 2, "pixelLightCount": 3, "particlePhysicsQuality": 2, "lodHigh": true,  "mirrorFull": true,  "limitParticleSystems": false, "screenshot4k": true },
+    "3": { "antialiasing": 4, "shadowQuality": 2, "pixelLightCount": 3, "particlePhysicsQuality": 2, "lodHigh": true,  "mirrorFull": true,  "limitParticleSystems": false, "screenshot4k": true },
+    "2": { "antialiasing": 4, "shadowQuality": 2, "pixelLightCount": 2, "particlePhysicsQuality": 1, "lodHigh": true,  "mirrorFull": false, "limitParticleSystems": false, "screenshot4k": false },
+    "1": { "antialiasing": 2, "shadowQuality": 1, "pixelLightCount": 1, "particlePhysicsQuality": 1, "lodHigh": true,  "mirrorFull": false, "limitParticleSystems": true,  "screenshot4k": false },
+    "0": { "antialiasing": 2, "shadowQuality": 0, "pixelLightCount": 1, "particlePhysicsQuality": 0, "lodHigh": false, "mirrorFull": false, "limitParticleSystems": true,  "screenshot4k": false }
+  },
+  "avatars": {
+    "4": { "maxShownAvatars": null, "blockVeryPoor": false },
+    "3": { "maxShownAvatars": 40,   "blockVeryPoor": false },
+    "2": { "maxShownAvatars": 30,   "blockVeryPoor": false },
+    "1": { "maxShownAvatars": 20,   "blockVeryPoor": true },
+    "0": { "maxShownAvatars": 12,   "blockVeryPoor": true }
+  },
+  "cache": [
+    { "minFreeGB": 400, "cacheSizeGB": 120, "expiryDays": 90 },
+    { "minFreeGB": 200, "cacheSizeGB": 80,  "expiryDays": 60 },
+    { "minFreeGB": 100, "cacheSizeGB": 50,  "expiryDays": 30 }
+  ]
+}

@@ -1,0 +1,9 @@
+# Local run output (the tool writes to %LOCALAPPDATA% by default, but -DataDir may point here)
+backups/
+reports/
+*.reg
+Thumbs.db
+desktop.ini
+
+# Build output (build\Build-Exe.ps1)
+dist/
