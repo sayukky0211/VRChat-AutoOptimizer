@@ -39,6 +39,6 @@ jobs:
         shell: pwsh
         run: |
           Install-Module PSScriptAnalyzer -Force -Scope CurrentUser
-          $results = Invoke-ScriptAnalyzer -Path src, tests, build -Recurse -Settings ./PSScriptAnalyzerSettings.psd1
+          $results = foreach ($dir in 'src', 'tests', 'build') { Invoke-ScriptAnalyzer -Path $dir -Recurse -Settings ./PSScriptAnalyzerSettings.psd1 }
           $results | Format-Table -AutoSize | Out-String -Width 200 | Write-Host
           if ($results | Where-Object Severity -eq 'Error') { exit 1 }
